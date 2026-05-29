@@ -1,0 +1,14 @@
+{
+  "name": "foggyland-payment",
+  "version": "1.0.0",
+  "description": "Платёжный сервер FoggyLand (YooKassa)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "yookassa": "^1.4.1",
+    "cors": "^2.8.5"
+  }
+}
